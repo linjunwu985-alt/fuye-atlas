@@ -1,0 +1,14 @@
+# 本地验收截图，不入库
+_shots/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 编辑器
+.vscode/
+.idea/
+*.swp
+
+# 依赖（本站在运行时无依赖）
+node_modules/
